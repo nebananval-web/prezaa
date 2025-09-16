@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заповедники России: Интерактивная карта</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        .card-bg-1 { background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.1)), url('https://placehold.co/600x400/34495e/ffffff?text=Байкал'); background-size: cover; background-position: center; }
+        .card-bg-2 { background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.1)), url('https://placehold.co/600x400/8e44ad/ffffff?text=Камчатка'); background-size: cover; background-position: center; }
+        .card-bg-3 { background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.1)), url('https://placehold.co/600x400/27ae60/ffffff?text=Кавказ'); background-size: cover; background-position: center; }
+        .card-bg-4 { background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.1)), url('https://placehold.co/600x400/c0392b/ffffff?text=Саяны'); background-size: cover; background-position: center; }
+        .card-bg-5 { background-image: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.1)), url('https://placehold.co/600x400/f39c12/ffffff?text=Дальний+Восток'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-800 dark:text-gray-200">
+    <div class="container mx-auto p-4 md:p-8">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white">Уникальные заповедники России</h1>
+        </header>
+
+        <!-- Контейнер для карточек -->
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Карточка 1: Байкальский заповедник -->
+            <div class="card card-bg-1 rounded-2xl overflow-hidden shadow-lg h-96 flex flex-col justify-end text-white p-6">
+                <h2 class="text-2xl font-bold mb-2">Байкальский заповедник</h2>
+                <p class="text-sm mb-4 leading-relaxed">Ключевые виды: бурый медведь, соболь, северный олень. В охранной зоне встречается уникальный пресноводный тюлень — байкальская нерпа.</p>
+                <a href="http://baikal-zapovednik.ru/" target="_blank" rel="noopener noreferrer" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition-colors text-center">
+                    Официальный сайт
+                </a>
+            </div>
+
+            <!-- Карточка 2: Кроноцкий заповедник -->
+            <div class="card card-bg-2 rounded-2xl overflow-hidden shadow-lg h-96 flex flex-col justify-end text-white p-6">
+                <h2 class="text-2xl font-bold mb-2">Кроноцкий заповедник</h2>
+                <p class="text-sm mb-4 leading-relaxed">Дом для крупнейшей в России охраняемой популяции бурого медведя. Здесь также обитают снежный баран, сивучи и каланы.</p>
+                <a href="https://kronoki.ru/" target="_blank" rel="noopener noreferrer" class="inline-block bg-purple-600 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded-lg transition-colors text-center">
+                    Официальный сайт
+                </a>
+            </div>
+
+            <!-- Карточка 3: Кавказский заповедник -->
+            <div class="card card-bg-3 rounded-2xl overflow-hidden shadow-lg h-96 flex flex-col justify-end text-white p-6">
+                <h2 class="text-2xl font-bold mb-2">Кавказский заповедник</h2>
+                <p class="text-sm mb-4 leading-relaxed">Символ заповедника — кавказский зубр, спасенный от полного исчезновения. Также под охраной находятся серна и кавказский благородный олень.</p>
+                <a href="https://kavkazzapoved.ru/" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg transition-colors text-center">
+                    Официальный сайт
+                </a>
+            </div>
+
+            <!-- Карточка 4: Саяно-Шушенский заповедник -->
+            <div class="card card-bg-4 rounded-2xl overflow-hidden shadow-lg h-96 flex flex-col justify-end text-white p-6">
+                <h2 class="text-2xl font-bold mb-2">Саяно-Шушенский заповедник</h2>
+                <p class="text-sm mb-4 leading-relaxed">Основная задача — сохранение популяции снежного барса (ирбиса), одного из самых скрытных и редких хищников планеты.</p>
+                <a href="https://sayanzapoved.ru/" target="_blank" rel="noopener noreferrer" class="inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition-colors text-center">
+                    Официальный сайт
+                </a>
+            </div>
+
+            <!-- Карточка 5: Национальный парк "Земля леопарда" -->
+            <div class="card card-bg-5 rounded-2xl overflow-hidden shadow-lg h-96 flex flex-col justify-end text-white p-6">
+                <h2 class="text-2xl font-bold mb-2">Земля леопарда</h2>
+                <p class="text-sm mb-4 leading-relaxed">Создан для защиты самой редкой крупной кошки в мире — дальневосточного леопарда. Здесь же обитает и амурский тигр.</p>
+                <a href="https://leopard-land.ru/" target="_blank" rel="noopener noreferrer" class="inline-block bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-2 px-4 rounded-lg transition-colors text-center">
+                    Официальный сайт
+                </a>
+            </div>
+
+        </main>
+
+    </div>
+</body>
+</html>
+
+
